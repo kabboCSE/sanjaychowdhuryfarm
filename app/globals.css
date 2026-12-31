@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: var(--font-noto-sans-bengali), "Noto Sans Bengali", system-ui, -apple-system, sans-serif;
+  --color-paddy-green: #2E7D32;
+  --color-paddy-green-dark: #4CAF50;
+  --color-harvest-gold: #C9A227;
+  --color-harvest-gold-dark: #E0B84A;
+  --color-packet-red: #C62828;
+  --color-packet-red-dark: #EF5350;
+}
+
+:root {
+  --background: #FFFDF7;
+  --surface: #FFFFFF;
+  --surface-alt: #F6F4EC;
+  --foreground: #1B1B1B;
+  --muted: #5F6B5F;
+  --border: #E5E2D7;
+  --primary: #2E7D32;
+  --primary-hover: #1B5E20;
+  --secondary: #C9A227;
+  --accent: #C62828;
+}
+
+.dark {
+  --background: #0F1A12;
+  --surface: #16241A;
+  --surface-alt: #1C2E21;
+  --foreground: #ECEDE8;
+  --muted: #A3B0A3;
+  --border: #263B2C;
+  --primary: #4CAF50;
+  --primary-hover: #66BB6A;
+  --secondary: #E0B84A;
+  --accent: #EF5350;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-noto-sans-bengali), "Noto Sans Bengali", system-ui, sans-serif;
+  line-height: 1.7;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  overflow-x: hidden;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
