@@ -44,6 +44,7 @@ export const NAV_LINKS = [
 export const HERO_SLIDES = [
   {
     image: "/images/hero.jpeg",
+    imagePosition: "object-[72%_20%] sm:object-[68%_center] lg:object-center",
     alt: "কৃষকের হাতে ইন্ডিয়ান সম্পা কাটারি ধানের বীজের প্যাকেট",
     badge: "ফাউন্ডেশন সিড ভ্যারাইটি · A Product of India",
     title: "ইন্ডিয়ান সম্পা কাটারি — বাম্পার ফলনের নিশ্চয়তা",
@@ -52,6 +53,7 @@ export const HERO_SLIDES = [
   },
   {
     image: "/images/hero-2.jpeg",
+    imagePosition: "object-[74%_center] sm:object-[70%_center] lg:object-center",
     alt: "সোনালি ধানক্ষেতে ইন্ডিয়ান সম্পা কাটারি আসল ধানের বীজ",
     badge: "১০০% আসল বীজ · Export Quality",
     title: "যেকোনো কাটারির চেয়ে মণে ৪০০ টাকা বেশি বাজারমূল্য",

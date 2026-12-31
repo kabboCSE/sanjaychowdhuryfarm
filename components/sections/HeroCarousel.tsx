@@ -47,21 +47,21 @@ export function HeroCarousel() {
               dir="ltr"
               className="relative min-w-0 flex-[0_0_100%]"
             >
-              <div className="relative h-[74vh] min-h-[500px] max-h-[760px] w-full">
+              <div className="relative h-[78vh] min-h-[540px] max-h-[760px] w-full sm:h-[74vh] sm:min-h-[500px]">
                 <Image
                   src={slide.image}
                   alt={slide.alt}
                   fill
                   priority={index === 0}
                   sizes="100vw"
-                  className="object-cover object-center"
+                  className={`object-cover ${slide.imagePosition}`}
                 />
                 {/* Rich gradient overlay for readability in both light and dark modes */}
-                <div className="absolute inset-0 bg-gradient-to-r from-[#0B190E]/90 via-[#0B190E]/65 to-[#0B190E]/30 sm:via-[#0B190E]/55" />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0B190E]/85 via-transparent to-[#0B190E]/25" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0B190E]/92 via-[#0B190E]/45 to-[#0B190E]/15 sm:bg-gradient-to-r sm:from-[#0B190E]/90 sm:via-[#0B190E]/55 sm:to-[#0B190E]/25" />
+                <div className="absolute inset-0 hidden bg-gradient-to-t from-[#0B190E]/80 via-transparent to-[#0B190E]/20 sm:block" />
 
                 {/* Text Content */}
-                <div className="relative z-10 mx-auto flex h-full max-w-7xl items-center px-4 sm:px-6 lg:px-8">
+                <div className="relative z-10 mx-auto flex h-full max-w-7xl items-end px-4 pb-14 pt-20 sm:items-center sm:px-6 sm:py-0 lg:px-8">
                   <div className="max-w-2xl space-y-5 text-white">
                     <div className="inline-flex items-center gap-2 rounded-full border border-[#E0B84A]/50 bg-[#0F1A12]/70 px-4 py-1.5 text-xs font-semibold text-[#F6D56B] backdrop-blur-sm sm:text-sm">
                       <Sparkles className="h-3.5 w-3.5" />
